@@ -14,14 +14,15 @@ class TimelineEventCard extends StatelessWidget {
   final String text;
   final bool darkMode;
 
-  /// When stacked, show the year as a single compact line ("700 BCE") with capped text scale. Used by the Timeline popup,
-  /// where vertical space is limited.
+  /// When stacked, show the year as a single compact line ("700 BCE") with capped text scale. Used by the Timeline
+  /// popup, where vertical space is limited.
   final bool compactYear;
 
   /// Max text scale for the compact year header.
   static const double compactYearMaxTextScale = 1.5;
 
-  /// Above this text scale, the year column is too narrow for the text beside it, so the card stacks vertically. (Text scale is capped app-wide at [WondersApp.maxTextScale].)
+  /// Above this text scale, the year column is too narrow for the text beside it, so the card stacks vertically.
+  /// (Text scale is capped app-wide at [WondersApp.maxTextScale].)
   static const double stackedTextScale = 1.5;
 
   @override
@@ -52,8 +53,6 @@ class TimelineEventCard extends StatelessWidget {
               alignment: Alignment.centerLeft,
               child: Text(
                 StringUtils.formatYr(year),
-                maxLines: 1,
-                softWrap: false,
                 style: $styles.text.h3.copyWith(fontWeight: FontWeight.w400, height: 1),
               ),
             ),

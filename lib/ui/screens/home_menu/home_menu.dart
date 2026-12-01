@@ -130,7 +130,8 @@ class _HomeMenuState extends State<HomeMenu> {
     return ValueListenableBuilder(
       valueListenable: settingsLogic.currentLocale,
       builder: (_, _, _) {
-        // IntrinsicWidth gives all three buttons the width of the widest one, so their start-aligned icons share a left edge.
+        // IntrinsicWidth gives all three buttons the width of the widest one, so their start-aligned icons share a
+        // left edge.
         return IntrinsicWidth(
           child: SeparatedColumn(
             crossAxisAlignment: CrossAxisAlignment.stretch,

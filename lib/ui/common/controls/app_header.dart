@@ -47,7 +47,8 @@ class AppHeader extends StatelessWidget {
             trailing: trailing != null
                 ? Padding(
                     padding: EdgeInsets.only(right: $styles.insets.sm),
-                    // Text-based trailing widgets (eg. the locale switcher) shrink to fit the header at large text scales.
+                    // Text-based trailing widgets (eg. the locale switcher) shrink to fit the header at large text
+                    // scales.
                     child: FittedBox(fit: BoxFit.scaleDown, child: trailing!.call(context)),
                   )
                 : null,

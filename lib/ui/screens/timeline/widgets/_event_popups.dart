@@ -33,7 +33,8 @@ class _EventPopupsState extends State<_EventPopups> {
   @override
   Widget build(BuildContext context) {
     final evt = _eventToShow;
-    // At large text sizes the card is taller than the viewport, so it gets a wider layout with a capped, scrollable height.
+    // At large text sizes the card is taller than the viewport, so it gets a wider layout with a capped, scrollable
+    // height.
     final bool largeText = MediaQuery.textScalerOf(context).scale(1) >= TimelineEventCard.stackedTextScale;
     return LayoutBuilder(
       builder: (_, constraints) {
@@ -54,7 +55,8 @@ class _EventPopupsState extends State<_EventPopups> {
             0.0,
             constraints.maxHeight / 2 - _DashedDividerWithYear.labelHeight(context) - $styles.insets.xs,
           );
-          // Start where the timeline sections do (right of the year column, see _ScrollingViewport) so the years stay visible.
+          // Start where the timeline sections do (right of the year column, see _ScrollingViewport) so the years stay
+          // visible.
           final double contentWidth = min($styles.sizes.maxContentWidth2, constraints.maxWidth);
           final double left = (constraints.maxWidth - contentWidth) / 2 + _YearMarkers.width;
           return SizedBox(

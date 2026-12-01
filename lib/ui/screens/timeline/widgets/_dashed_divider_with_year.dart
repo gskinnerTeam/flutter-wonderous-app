@@ -4,7 +4,8 @@ class _DashedDividerWithYear extends StatelessWidget {
   const _DashedDividerWithYear(this.year);
   final int year;
 
-  /// The label is already display-sized, so it stops growing sooner than body text to stay clear of the timeline columns.
+  /// The label is already display-sized, so it stops growing sooner than body text to stay clear of the timeline
+  /// columns.
   static const double maxTextScale = 1.5;
 
   /// Height of the year label at the current (capped) text scale; it sits directly above the dashed line.

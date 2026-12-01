@@ -84,8 +84,6 @@ class _YearMarker extends StatelessWidget {
                   fit: BoxFit.scaleDown,
                   child: Text(
                     '${yr.abs()}',
-                    maxLines: 1,
-                    softWrap: false,
                     style: $styles.text.body.copyWith(color: Colors.white, height: 1),
                   ),
                 ),

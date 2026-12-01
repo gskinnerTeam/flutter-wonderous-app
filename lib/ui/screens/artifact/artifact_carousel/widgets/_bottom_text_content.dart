@@ -41,8 +41,8 @@ class _BottomTextContent extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.start,
               children: [
                 Gap($styles.insets.md),
-                // Takes the space the page indicator and button don't need (this used to be a Spacer below the text),
-                // so at large text scales the date can shrink to fit instead of overflowing.
+                // Takes the space the page indicator and button don't need, so at large text scales the date can shrink
+                // to fit instead of overflowing.
                 Expanded(
                   child: IgnorePointerKeepSemantics(
                     child: Semantics(

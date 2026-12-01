@@ -36,7 +36,8 @@ void main() async {
 class WondersApp extends StatefulWidget with GetItStatefulWidgetMixin {
   WondersApp({super.key});
 
-  /// Upper limit for the system text size. Text still grows with the OS setting (200%, Android's maximum), but iOS's largest accessibility sizes (up to ~3.1x) don't break fixed-size layouts.
+  /// Upper limit for the system text size. Text still grows with the OS setting (200%, Android's maximum), but iOS's
+  /// largest accessibility sizes (up to ~3.1x) don't break fixed-size layouts.
   static const double maxTextScale = 2;
 
   @override
