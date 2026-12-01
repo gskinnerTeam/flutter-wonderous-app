@@ -73,8 +73,8 @@ class _YearMarker extends StatelessWidget {
           height: 0,
           child: OverflowBox(
             alignment: scaledText ? Alignment.topRight : Alignment.topCenter,
-            maxHeight: width,
-            maxWidth: width,
+            maxHeight: 100,
+            maxWidth: 100,
             child: Padding(
               padding: EdgeInsets.only(right: scaledText ? scaledTextRightInset : 0),
               child: FractionalTranslation(
