@@ -27,9 +27,9 @@ jobs:
       - name: Upload to SFTP
         uses: wlixcc/SFTP-Deploy-Action@v1.2.4
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
+          server: ftp.gskinner.com
+          username: ${{ secrets.WONDEROUS_APP_SFTP_USER }}
+          password: ${{ secrets.WONDEROUS_APP_SFTP_PASSWORD }}
           local_path: ./build/web/*
           remote_path: ${{ env.REMOTE_DIR }}/web
           sftp_only: true
